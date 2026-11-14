@@ -1,18 +1,43 @@
-# Atharv Portfolio
+# Portfolio
 
-Atharv Portfolio
+**Live demo:** https://chandrasen74.github.io/Portfolio/  
+**Repository:** https://github.com/Chandrasen74/Portfolio
+
+![Screenshot of Portfolio](screenshot.png)
 
 ## Overview
-**Portfolio** is a JavaScript, HTML, CSS project with a browser-viewable demo (GitHub Pages).
+`Portfolio` is a HTML/CSS/JavaScript project.
+- **Primary language:** JavaScript
+- **Languages detected:** JavaScript, CSS, PHP, HTML
+- **Stack/tech:** HTML, CSS, JavaScript
+- **Entry point:** `index.html`
+- **Key files:** `index.html`
 
-- Primary language: **JavaScript**
-- Detected stack: JavaScript, HTML, CSS
-- HTML title: Atharv Portfolio
+## Language & stack details
+- Languages: JavaScript, CSS, PHP, HTML
+- Frameworks/tools/libraries: HTML, CSS, JavaScript
 
-**Live/demo:** https://chandrasen74.github.io/Portfolio/
+## How to install & run
+### Prerequisites
+- A modern web browser
+- (Optional) [Python 3](https://www.python.org/) or any static file server for local serving
 
-## Repository contents
+### Run locally
+```bash
+git clone https://github.com/Chandrasen74/Portfolio.git
+cd Portfolio
+```
+- **Option 1:** open `index.html` directly in your browser
+- **Option 2:** serve locally (recommended for some JS features):
+```bash
+python -m http.server 8000
+# then open http://localhost:8000
+```
+
+## Repository structure (top-level/sample)
 - `README.md`
+- `assets/bootstrap/css/bootstrap.min.css`
+- `assets/bootstrap/js/bootstrap.min.js`
 - `assets/css/animate.css`
 - `assets/css/close.gif`
 - `assets/css/magic-mouse.css`
@@ -42,15 +67,15 @@ Atharv Portfolio
 - `assets/fonts/themify.svg`
 - `assets/fonts/themify.ttf`
 - `assets/fonts/themify.woff`
-- ... and 30 more
-
-## Getting started
-```bash
-git clone https://github.com/Chandrasen74/Portfolio.git
-cd Portfolio
-# open index.html in a browser, or serve locally:
-python -m http.server 8000
-```
+- `assets/img/bg.jpg`
+- `assets/img/blog/1.jpg`
+- `assets/img/blog/2.jpg`
+- `assets/img/blog/3.jpg`
+- `assets/img/blog/single_blog.jpg`
+- `assets/img/counter-bg.jpg`
+- `assets/img/counter-bg2.jpg`
+- `assets/img/light-banner.jpg`
+- ... and 45 more file(s)
 
 ## Status
-README generated/updated as part of a profile-wide documentation pass based on repository contents.
+Documented with screenshot, language/stack details, and setup instructions as part of a profile-wide README update.
