@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/Portfolio/  
 **Repository:** https://github.com/Chandrasen74/Portfolio
 
+![Demo GIF of Portfolio](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Portfolio](screenshot.png)
+
+
+</details>
 
 ## Overview
 `Portfolio` is a HTML/CSS/JavaScript project.
